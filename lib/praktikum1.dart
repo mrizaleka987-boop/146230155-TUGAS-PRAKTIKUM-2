@@ -326,6 +326,77 @@ class _Praktikum1PageState extends State<Praktikum1Page> {
   // ================= HALAMAN PROFIL =================
 
   Widget halamanProfil() {
-    return const SizedBox();
+    return SingleChildScrollView(
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            const SizedBox(height: 20),
+
+            CircleAvatar(
+              radius: 60,
+              backgroundColor: Colors.indigo.shade100,
+              child: const Icon(Icons.person, size: 70, color: Colors.indigo),
+            ),
+
+            const SizedBox(height: 15),
+
+            const Text(
+              "M. RIZAL EKA SAPUTRA",
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+            ),
+
+            const SizedBox(height: 20),
+
+            Card(
+              elevation: 4,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+              child: Column(
+                children: const [
+                  ListTile(
+                    leading: Icon(Icons.phone, color: Colors.green),
+                    title: Text("No Telp"),
+                    subtitle: Text("1462300155"),
+                  ),
+                  Divider(height: 1),
+                  ListTile(
+                    leading: Icon(Icons.email, color: Colors.red),
+                    title: Text("Gmail"),
+                    subtitle: Text("rizalpraktikum@gmail.com"),
+                  ),
+                  Divider(height: 1),
+                  ListTile(
+                    leading: Icon(Icons.location_on, color: Colors.orange),
+                    title: Text("Lokasi"),
+                    subtitle: Text("Surabaya"),
+                  ),
+                  Divider(height: 1),
+                  ListTile(
+                    leading: Icon(Icons.camera_alt, color: Colors.purple),
+                    title: Text("Instagram"),
+                    subtitle: Text("@julianalvarez"),
+                  ),
+                  Divider(height: 1),
+                  ListTile(
+                    leading: Icon(Icons.settings, color: Colors.indigo),
+                    title: Text("Pengaturan"),
+                  ),
+                ],
+              ),
+            ),
+
+            const SizedBox(height: 20),
+
+            const Text(
+              "Perpustakaan Digital v1.0",
+              style: TextStyle(color: Colors.grey),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
